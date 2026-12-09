@@ -1,0 +1,19 @@
+{
+  "name": "agent-tools",
+  "owner": {
+    "name": "System Metaphor"
+  },
+  "metadata": {
+    "description": "Open source prompts and skills for Claude and other AI agents."
+  },
+  "plugins": [
+    {
+      "name": "crypto-audit",
+      "source": "./plugins/crypto-audit",
+      "description": "Read-only cryptography and post-quantum readiness audit for Java, C#, Python and Node.js/TypeScript codebases.",
+      "license": "GPL-3.0-or-later",
+      "category": "security",
+      "keywords": ["security", "cryptography", "audit", "post-quantum", "pqc"]
+    }
+  ]
+}
