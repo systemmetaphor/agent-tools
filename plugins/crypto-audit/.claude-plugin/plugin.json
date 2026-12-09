@@ -1,0 +1,11 @@
+{
+  "name": "crypto-audit",
+  "version": "1.0.0",
+  "description": "Read-only cryptography and post-quantum readiness audit for Java, C#, Python and Node.js/TypeScript codebases.",
+  "author": {
+    "name": "System Metaphor"
+  },
+  "repository": "https://github.com/systemmetaphor/agent-tools",
+  "license": "GPL-3.0-or-later",
+  "keywords": ["security", "cryptography", "audit", "post-quantum", "pqc"]
+}
